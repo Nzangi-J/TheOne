@@ -1,0 +1,13 @@
+# Cache et builds générés par Unity
+UnityApp/[Ll]ibrary/
+UnityApp/[Tt]emp/
+UnityApp/[Oo]bj/
+UnityApp/[Bb]uild/
+UnityApp/[Bb]uilds/
+UnityApp/[Ll]ogs/
+UnityApp/[Uu]serSettings/
+
+# Fichiers de projet C# générés et exécutable C local
+*.csproj
+*.sln
+Code/image_engine
